@@ -1,0 +1,1 @@
+[{"uid":"b0819c33ceeaad75","name":"@Web Browser context playwright test","time":{"start":1785259734182,"stop":1785259736414,"duration":2232},"status":"passed","severity":"normal"},{"uid":"3ae0426030a3c398","name":"@Web Page playwright test","time":{"start":1785259727012,"stop":1785259733054,"duration":6042},"status":"failed","severity":"normal"}]

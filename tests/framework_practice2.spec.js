@@ -1,0 +1,21 @@
+const {test,expect}=require('@playwright/test')
+const {LandingPage}=require('../pageObjectsPractice/LandingPage')
+const { OrderSummaryPage } = require('../pageObjectsPractice/OrderSummaryPage')
+const { CustomerDetails } = require('../pageObjectsPractice/coustomerDetails')
+const dataset=JSON.parse(JSON.stringify(require('../Test_Data/orderDetails.json')))
+
+test('test framework_2',async({browser})=>{
+    const context=await browser.newContext()
+    const page=await context.newPage()
+    const landingPage=new LandingPage(page)
+    const orderSummaryPage= new OrderSummaryPage(page)
+    const customerDetails=new CustomerDetails(page)
+    await landingPage.navigateToWebsite()
+    await landingPage.searchForProduct(dataset[0].searchText)
+    await landingPage.chooseDesiredProcuct(dataset[0].productName)
+    await landingPage.openCartAndProceedCheckout()
+    await orderSummaryPage.applyCouponCode('rahulshettyacademy')
+    await orderSummaryPage.placeOrder()
+    await customerDetails.selectCountryAndProceed()
+
+})
