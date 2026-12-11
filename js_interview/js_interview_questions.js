@@ -150,7 +150,8 @@ console.log(totalScorePassedStu)
 
 console.log("this is sample change")
 
-let limit=12
+
+let limit=20
 
 console.log(limit)
 
