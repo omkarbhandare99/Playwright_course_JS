@@ -150,9 +150,9 @@ console.log(totalScorePassedStu)
 
 console.log("this is sample change")
 
-let c=25
+let age=12
 
-console.log(c)
+console.log(age)
 
 
 
