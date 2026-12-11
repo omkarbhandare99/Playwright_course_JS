@@ -150,7 +150,7 @@ console.log(totalScorePassedStu)
 
 console.log("this is sample change")
 
-let c=12
+let c=25
 
 console.log(c)
 
